@@ -1,11 +1,11 @@
-version: 7.23.23
+version: 7.23.24
 files:
   - url: Mimicry.app.tar.gz
-    sha512: K3FlV/THLRRCRzZg8EwJTag3VwEYg74yd6PE1qKtsL/ovIrknAyRBR1IMHPaBblqKu8ZZgwQlplbcs7bhVyi0Q==
-    size: 9891939
-  - url: Mimicry_7.23.23_aarch64.dmg
-    sha512: 9cQZCR0GlPrTFCf/TM90D5EN8YgYdcGE7re8n0eCYTt0HDAIH7F2jyTXtiVxjMYnx4y9aFqhTATzkjaurBl/0g==
-    size: 10317292
+    sha512: 87j0mNo5bCY1FsShRU3rBRUY7fgwfW/glN668zcgx+Hpt+k0yX2+Cf10FyDvrW61KAt/MFMukoExfbstcb7p/w==
+    size: 9893865
+  - url: Mimicry_7.23.24_aarch64.dmg
+    sha512: rH0GT6VKZuCRmwglt1AVw1yGAAAOkvLal3jJMJwBm/UptyeAMuGJZ3sJQi374iV/9d4Xhrhbu3YmvQskgcCGIQ==
+    size: 10320142
 path: Mimicry.app.tar.gz
-sha512: K3FlV/THLRRCRzZg8EwJTag3VwEYg74yd6PE1qKtsL/ovIrknAyRBR1IMHPaBblqKu8ZZgwQlplbcs7bhVyi0Q==
-releaseDate: '2026-11-29T12:51:50Z'
+sha512: 87j0mNo5bCY1FsShRU3rBRUY7fgwfW/glN668zcgx+Hpt+k0yX2+Cf10FyDvrW61KAt/MFMukoExfbstcb7p/w==
+releaseDate: '2026-11-29T13:50:20Z'
