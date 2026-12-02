@@ -467,7 +467,7 @@ This application uses the following open source software, including both direct 
 | esprima                     | 4.0.1   | BSD-2-Clause      | https://github.com/jquery/esprima.git                                              |
 | fflate                      | 0.8.3   | MIT               | https://github.com/101arrowz/fflate                                                |
 | html-parse-stringify        | 4.0.1   | MIT               | https://github.com/i18next/html-parse-stringify.git                                |
-| i18next                     | 27.0.1  | MIT               | https://github.com/i18next/i18next.git                                             |
+| i18next                     | 27.1.2  | MIT               | https://github.com/i18next/i18next.git                                             |
 | js-yaml                     | 5.5.0   | MIT               | https://github.com/nodeca/js-yaml                                                  |
 | json5                       | 2.2.3   | MIT               | https://github.com/json5/json5.git                                                 |
 | qrcode.react                | 4.2.0   | ISC               | https://github.com/zpao/qrcode.react.git                                           |
@@ -10504,7 +10504,7 @@ THE SOFTWARE.
 
 Used by (1):
 
-- i18next 27.0.1
+- i18next 27.1.2
 
 ```
 The MIT License (MIT)
