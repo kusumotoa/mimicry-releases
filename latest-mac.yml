@@ -1,11 +1,11 @@
-version: 7.23.69
+version: 7.23.70
 files:
   - url: Mimicry.app.tar.gz
-    sha512: T82OGF6cfx0Qd7oK5Hdp34mkOCzxMDsByqLeHoSAe5atpBr/5Rh77UWKOvXMN038rmmS8ntqIvWcs+qA4fYFpg==
-    size: 10014626
-  - url: Mimicry_7.23.69_aarch64.dmg
-    sha512: eNhU2PSObx64zXRQ+d28QOeDoSk+HnTfW2v0hRIy8HbubtRbFKS12OUGW4PTLlYID6ENEGvcgXmGU1DBQgBTkg==
-    size: 10437085
+    sha512: MuhSYi59yOYlrfS7kTBiIyaA0xSZ39CYu2hu5NckVICFzuEfKHcOINwVRcpOeoz+Eros/ORaDspA0UjVFep/qw==
+    size: 10014901
+  - url: Mimicry_7.23.70_aarch64.dmg
+    sha512: KoTWcvJidWO8p4YBQS/Jksaa9u2Qqfd1g81IdWFITC7HxXnSl3Fi12DHbflD02MJXIu7/7r2ur7+wiYh3uXgFQ==
+    size: 10437340
 path: Mimicry.app.tar.gz
-sha512: T82OGF6cfx0Qd7oK5Hdp34mkOCzxMDsByqLeHoSAe5atpBr/5Rh77UWKOvXMN038rmmS8ntqIvWcs+qA4fYFpg==
-releaseDate: '2026-12-03T21:55:35Z'
+sha512: MuhSYi59yOYlrfS7kTBiIyaA0xSZ39CYu2hu5NckVICFzuEfKHcOINwVRcpOeoz+Eros/ORaDspA0UjVFep/qw==
+releaseDate: '2026-12-03T22:22:48Z'
