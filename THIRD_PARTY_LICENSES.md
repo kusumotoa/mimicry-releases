@@ -264,9 +264,9 @@ This application uses the following open source software, including both direct 
 | rmcp                         | 3.10.0           | Apache-2.0                                          | https://github.com/modelcontextprotocol/rust-sdk/                  |
 | rmcp-macros                  | 3.10.0           | Apache-2.0                                          | https://github.com/modelcontextprotocol/rust-sdk/                  |
 | rowan                        | 0.16.1           | MIT OR Apache-2.0                                   | https://github.com/rust-analyzer/rowan                             |
-| rquickjs                     | 0.14.0           | MIT                                                 | https://github.com/DelSkayn/rquickjs.git                           |
-| rquickjs-core                | 0.14.0           | MIT                                                 | https://github.com/DelSkayn/rquickjs.git                           |
-| rquickjs-sys                 | 0.14.0           | MIT                                                 | https://github.com/DelSkayn/rquickjs.git                           |
+| rquickjs                     | 0.15.0           | MIT                                                 | https://github.com/DelSkayn/rquickjs.git                           |
+| rquickjs-core                | 0.15.0           | MIT                                                 | https://github.com/DelSkayn/rquickjs.git                           |
+| rquickjs-sys                 | 0.15.0           | MIT                                                 | https://github.com/DelSkayn/rquickjs.git                           |
 | rustc-hash                   | 1.1.0            | Apache-2.0/MIT                                      | https://github.com/rust-lang-nursery/rustc-hash                    |
 | rustc-hash                   | 2.1.3            | Apache-2.0 OR MIT                                   | https://github.com/rust-lang/rustc-hash                            |
 | rusticata-macros             | 4.1.0            | MIT/Apache-2.0                                      | https://github.com/rusticata/rusticata-macros.git                  |
@@ -292,7 +292,7 @@ This application uses the following open source software, including both direct 
 | serde_core                   | 1.0.229          | MIT OR Apache-2.0                                   | https://github.com/serde-rs/serde                                  |
 | serde_derive                 | 1.0.229          | MIT OR Apache-2.0                                   | https://github.com/serde-rs/serde                                  |
 | serde_derive_internals       | 0.29.1           | MIT OR Apache-2.0                                   | https://github.com/serde-rs/serde                                  |
-| serde_json                   | 1.0.154          | MIT OR Apache-2.0                                   | https://github.com/serde-rs/json                                   |
+| serde_json                   | 1.0.157          | MIT OR Apache-2.0                                   | https://github.com/serde-rs/json                                   |
 | serde_path_to_error          | 0.1.20           | MIT OR Apache-2.0                                   | https://github.com/dtolnay/path-to-error                           |
 | serde_repr                   | 0.1.20           | MIT OR Apache-2.0                                   | https://github.com/dtolnay/serde-repr                              |
 | serde_spanned                | 1.1.1            | MIT OR Apache-2.0                                   | https://github.com/toml-rs/toml                                    |
@@ -452,9 +452,9 @@ This application uses the following open source software, including both direct 
 | @react-aria/interactions    | 3.28.1  | Apache-2.0        | https://github.com/adobe/react-spectrum                                            |
 | @react-types/shared         | 3.37.0  | Apache-2.0        | https://github.com/adobe/react-spectrum                                            |
 | @swc/helpers                | 0.5.23  | Apache-2.0        | https://github.com/swc-project/swc.git                                             |
-| @tanstack/react-virtual     | 3.14.26 | MIT               | https://github.com/TanStack/virtual.git                                            |
-| @tanstack/virtual-core      | 3.19.11 | MIT               | https://github.com/TanStack/virtual.git                                            |
-| @tauri-apps/api             | 2.12.4  | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri.git                                            |
+| @tanstack/react-virtual     | 3.14.28 | MIT               | https://github.com/TanStack/virtual.git                                            |
+| @tanstack/virtual-core      | 3.19.13 | MIT               | https://github.com/TanStack/virtual.git                                            |
+| @tauri-apps/api             | 2.12.5  | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri.git                                            |
 | @tauri-apps/plugin-dialog   | 2.8.4   | MIT OR Apache-2.0 | https://github.com/tauri-apps/plugins-workspace                                    |
 | @types/react                | 19.3.0  | MIT               | https://github.com/DefinitelyTyped/DefinitelyTyped.git                             |
 | argparse                    | 3.0.4   | PSF-2.0           | https://github.com/nodeca/argparse                                                 |
@@ -467,14 +467,14 @@ This application uses the following open source software, including both direct 
 | esprima                     | 4.0.1   | BSD-2-Clause      | https://github.com/jquery/esprima.git                                              |
 | fflate                      | 0.8.3   | MIT               | https://github.com/101arrowz/fflate                                                |
 | html-parse-stringify        | 4.0.1   | MIT               | https://github.com/i18next/html-parse-stringify.git                                |
-| i18next                     | 27.1.2  | MIT               | https://github.com/i18next/i18next.git                                             |
+| i18next                     | 27.2.4  | MIT               | https://github.com/i18next/i18next.git                                             |
 | js-yaml                     | 5.5.0   | MIT               | https://github.com/nodeca/js-yaml                                                  |
 | json5                       | 2.2.3   | MIT               | https://github.com/json5/json5.git                                                 |
 | qrcode.react                | 4.2.0   | ISC               | https://github.com/zpao/qrcode.react.git                                           |
 | react                       | 19.3.1  | MIT               | https://github.com/react/react.git                                                 |
 | react-aria                  | 3.53.1  | Apache-2.0        | https://github.com/adobe/react-spectrum                                            |
 | react-dom                   | 19.3.1  | MIT               | https://github.com/react/react.git                                                 |
-| react-i18next               | 18.0.1  | MIT               | https://github.com/i18next/react-i18next.git                                       |
+| react-i18next               | 18.0.3  | MIT               | https://github.com/i18next/react-i18next.git                                       |
 | react-stately               | 3.51.0  | Apache-2.0        | https://github.com/adobe/react-spectrum                                            |
 | scheduler                   | 0.28.0  | MIT               | https://github.com/react/react.git                                                 |
 | style-mod                   | 4.1.4   | MIT               | https://code.haverbeke.berlin/marijn/style-mod.git                                 |
@@ -1087,8 +1087,8 @@ limitations under the License.
 
 Used by (2):
 
-- @tanstack/react-virtual 3.14.26
-- @tanstack/virtual-core 3.19.11
+- @tanstack/react-virtual 3.14.28
+- @tanstack/virtual-core 3.19.13
 
 ```
 MIT License
@@ -1118,7 +1118,7 @@ SOFTWARE.
 
 Used by (18):
 
-- @tauri-apps/api 2.12.4
+- @tauri-apps/api 2.12.5
 - fdeflate 0.3.7
 - image 0.25.10
 - miniz_oxide 0.8.9
@@ -1317,40 +1317,11 @@ Used by (18):
    END OF TERMS AND CONDITIONS
 ```
 
-### Text 10 (LICENSE.spdx)
-
-Used by (1):
-
-- @tauri-apps/api 2.12.4
-
-```
-SPDXVersion: SPDX-2.1
-DataLicense: CC0-1.0
-PackageName: tauri
-DataFormat: SPDXRef-1
-PackageSupplier: Organization: The Tauri Programme in the Commons Conservancy
-PackageHomePage: https://tauri.app
-PackageLicenseDeclared: Apache-2.0
-PackageLicenseDeclared: MIT
-PackageCopyrightText: 2019-2025, The Tauri Programme in the Commons Conservancy
-PackageSummary: <text>Tauri is a rust project that enables developers to make secure
-and small desktop applications using a web frontend.
-                </text>
-PackageComment: <text>The package includes the following libraries; see
-Relationship information.
-                </text>
-Created: 2019-05-20T09:00:00Z
-PackageDownloadLocation: git://github.com/tauri-apps/tauri
-PackageDownloadLocation: git+https://github.com/tauri-apps/tauri.git
-PackageDownloadLocation: git+ssh://github.com/tauri-apps/tauri.git
-Creator: Person: Daniel Thompson-Yvetot
-```
-
-### Text 11 (LICENSE-MIT)
+### Text 10 (LICENSE-MIT)
 
 Used by (7):
 
-- @tauri-apps/api 2.12.4
+- @tauri-apps/api 2.12.5
 - tauri 2.12.5
 - tauri-codegen 2.7.4
 - tauri-macros 2.7.4
@@ -1382,7 +1353,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 12 (LICENSE.spdx)
+### Text 11 (LICENSE.spdx)
 
 Used by (7):
 
@@ -1417,7 +1388,7 @@ PackageDownloadLocation: git+ssh://github.com/tauri-apps/tauri.git
 Creator: Person: Daniel Thompson-Yvetot
 ```
 
-### Text 13 (LICENSE)
+### Text 12 (LICENSE)
 
 Used by (1):
 
@@ -1447,7 +1418,7 @@ Used by (1):
     SOFTWARE
 ```
 
-### Text 14 (LICENSE-MIT)
+### Text 13 (LICENSE-MIT)
 
 Used by (49):
 
@@ -1487,7 +1458,7 @@ Used by (49):
 - serde_core 1.0.229
 - serde_derive 1.0.229
 - serde_derive_internals 0.29.1
-- serde_json 1.0.154
+- serde_json 1.0.157
 - serde_path_to_error 0.1.20
 - serde_repr 0.1.20
 - servo_arc 0.4.3
@@ -1527,7 +1498,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 15 (LICENSE-0BSD)
+### Text 14 (LICENSE-0BSD)
 
 Used by (1):
 
@@ -1548,7 +1519,7 @@ AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT
 OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ```
 
-### Text 16 (LICENSE-APACHE)
+### Text 15 (LICENSE-APACHE)
 
 Used by (2):
 
@@ -1759,7 +1730,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 17 (COPYING)
+### Text 16 (COPYING)
 
 Used by (5):
 
@@ -1775,7 +1746,7 @@ This project is dual-licensed under the Unlicense and MIT licenses.
 You may use this code under the terms of either license.
 ```
 
-### Text 18 (LICENSE-MIT)
+### Text 17 (LICENSE-MIT)
 
 Used by (6):
 
@@ -1810,7 +1781,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 19 (UNLICENSE)
+### Text 18 (UNLICENSE)
 
 Used by (6):
 
@@ -1848,7 +1819,7 @@ OTHER DEALINGS IN THE SOFTWARE.
 For more information, please refer to <http://unlicense.org/>
 ```
 
-### Text 20 (LICENSE, LICENSE.BSD-3-Clause)
+### Text 19 (LICENSE, LICENSE.BSD-3-Clause)
 
 Used by (3):
 
@@ -1871,7 +1842,7 @@ Redistribution and use in source and binary forms, with or without modification,
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### Text 21 (LICENSE-APACHE)
+### Text 20 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -2056,7 +2027,7 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 END OF TERMS AND CONDITIONS
 ```
 
-### Text 22 (LICENSE-MIT)
+### Text 21 (LICENSE-MIT)
 
 Used by (2):
 
@@ -2089,7 +2060,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 23 (LICENSE-MIT)
+### Text 22 (LICENSE-MIT)
 
 Used by (16):
 
@@ -2132,7 +2103,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 24 (LICENSE-APACHE)
+### Text 23 (LICENSE-APACHE)
 
 Used by (21):
 
@@ -2363,7 +2334,7 @@ Used by (21):
 
 ```
 
-### Text 25 (LICENSE-APACHE)
+### Text 24 (LICENSE-APACHE)
 
 Used by (33):
 
@@ -2387,7 +2358,7 @@ Used by (33):
 - serde_core 1.0.229
 - serde_derive 1.0.229
 - serde_derive_internals 0.29.1
-- serde_json 1.0.154
+- serde_json 1.0.157
 - serde_path_to_error 0.1.20
 - serde_repr 0.1.20
 - serde_urlencoded 0.7.1
@@ -2580,7 +2551,7 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 END OF TERMS AND CONDITIONS
 ```
 
-### Text 26 (LICENSE-MIT)
+### Text 25 (LICENSE-MIT)
 
 Used by (1):
 
@@ -2590,7 +2561,7 @@ Used by (1):
 ../../LICENSE-MIT
 ```
 
-### Text 27 (LICENSE-APACHE)
+### Text 26 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -2600,7 +2571,7 @@ Used by (1):
 ../../LICENSE-APACHE
 ```
 
-### Text 28 (LICENSE)
+### Text 27 (LICENSE)
 
 Used by (1):
 
@@ -2656,7 +2627,7 @@ agrees to be bound by the terms and conditions of this License
 Agreement.
 ```
 
-### Text 29 (LICENSE)
+### Text 28 (LICENSE)
 
 Used by (1):
 
@@ -2686,7 +2657,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 30 (LICENSE)
+### Text 29 (LICENSE)
 
 Used by (1):
 
@@ -2716,7 +2687,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 31 (LICENSE-MIT)
+### Text 30 (LICENSE-MIT)
 
 Used by (6):
 
@@ -2755,7 +2726,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 32 (LICENSE, LICENSE-APACHE)
+### Text 31 (LICENSE, LICENSE-APACHE)
 
 Used by (101):
 
@@ -3065,7 +3036,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 33 (LICENSE-THIRD-PARTY)
+### Text 32 (LICENSE-THIRD-PARTY)
 
 Used by (1):
 
@@ -3119,7 +3090,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 34 (LICENSE)
+### Text 33 (LICENSE)
 
 Used by (1):
 
@@ -3153,7 +3124,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 35 (LICENSE)
+### Text 34 (LICENSE)
 
 Used by (1):
 
@@ -3189,7 +3160,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 36 (LICENSE-MIT)
+### Text 35 (LICENSE-MIT)
 
 Used by (2):
 
@@ -3220,7 +3191,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 37 (LICENSE-MIT)
+### Text 36 (LICENSE-MIT)
 
 Used by (1):
 
@@ -3250,7 +3221,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 38 (LICENSE-APACHE)
+### Text 37 (LICENSE-APACHE)
 
 Used by (4):
 
@@ -3463,7 +3434,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 39 (LICENSE-MIT)
+### Text 38 (LICENSE-MIT)
 
 Used by (3):
 
@@ -3499,7 +3470,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 40 (LICENSE-MIT)
+### Text 39 (LICENSE-MIT)
 
 Used by (11):
 
@@ -3543,7 +3514,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 41 (LICENSE-APACHE)
+### Text 40 (LICENSE-APACHE)
 
 Used by (15):
 
@@ -3767,7 +3738,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 42 (LICENSE-MIT)
+### Text 41 (LICENSE-MIT)
 
 Used by (1):
 
@@ -3801,7 +3772,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 43 (LICENSE-MIT)
+### Text 42 (LICENSE-MIT)
 
 Used by (1):
 
@@ -3835,7 +3806,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 44 (LICENSE.MIT)
+### Text 43 (LICENSE.MIT)
 
 Used by (1):
 
@@ -3863,7 +3834,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 45 (LICENSE-MIT)
+### Text 44 (LICENSE-MIT)
 
 Used by (1):
 
@@ -3892,7 +3863,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 46 (COPYING)
+### Text 45 (COPYING)
 
 Used by (1):
 
@@ -3909,7 +3880,7 @@ This project is licensed under either of
 at your option.
 ```
 
-### Text 47 (LICENSE-MIT)
+### Text 46 (LICENSE-MIT)
 
 Used by (1):
 
@@ -3939,7 +3910,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 48 (LICENSE-ZLIB, LICENSE-ZLIB.md)
+### Text 47 (LICENSE-ZLIB, LICENSE-ZLIB.md)
 
 Used by (2):
 
@@ -3960,7 +3931,7 @@ Permission is granted to anyone to use this software for any purpose, including 
 3. This notice may not be removed or altered from any source distribution.
 ```
 
-### Text 49 (LICENSE-MIT)
+### Text 48 (LICENSE-MIT)
 
 Used by (1):
 
@@ -3978,7 +3949,7 @@ The above copyright notice and this permission notice (including the next paragr
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 50 (LICENSE-APACHE)
+### Text 49 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -4048,7 +4019,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 51 (LICENSE)
+### Text 50 (LICENSE)
 
 Used by (1):
 
@@ -4082,7 +4053,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 52 (LICENSE)
+### Text 51 (LICENSE)
 
 Used by (1):
 
@@ -4112,7 +4083,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 53 (LICENSE-MIT)
+### Text 52 (LICENSE-MIT)
 
 Used by (3):
 
@@ -4148,7 +4119,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 54 (LICENSE-MIT)
+### Text 53 (LICENSE-MIT)
 
 Used by (1):
 
@@ -4182,7 +4153,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 55 (LICENSE.txt)
+### Text 54 (LICENSE.txt)
 
 Used by (1):
 
@@ -4431,7 +4402,7 @@ limitations under the License.
 
 ```
 
-### Text 56 (license)
+### Text 55 (license)
 
 Used by (1):
 
@@ -4449,7 +4420,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 57 (LICENSE)
+### Text 56 (LICENSE)
 
 Used by (1):
 
@@ -4479,7 +4450,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 58 (LICENSE-MIT)
+### Text 57 (LICENSE-MIT)
 
 Used by (1):
 
@@ -4513,7 +4484,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 59 (LICENSE-APACHE)
+### Text 58 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -4724,7 +4695,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 60 (LICENSE-MIT)
+### Text 59 (LICENSE-MIT)
 
 Used by (1):
 
@@ -4759,7 +4730,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 61 (LICENSE-MIT)
+### Text 60 (LICENSE-MIT)
 
 Used by (1):
 
@@ -4789,7 +4760,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 62 (LICENSE-APACHE)
+### Text 61 (LICENSE-APACHE)
 
 Used by (2):
 
@@ -5000,7 +4971,7 @@ Used by (2):
    limitations under the License.
 ```
 
-### Text 63 (LICENSE-MIT)
+### Text 62 (LICENSE-MIT)
 
 Used by (6):
 
@@ -5039,7 +5010,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 64 (LICENSE-MIT)
+### Text 63 (LICENSE-MIT)
 
 Used by (2):
 
@@ -5074,7 +5045,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 65 (LICENSE-MIT)
+### Text 64 (LICENSE-MIT)
 
 Used by (1):
 
@@ -5104,7 +5075,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 66 (LICENSE)
+### Text 65 (LICENSE)
 
 Used by (1):
 
@@ -5132,7 +5103,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 67 (LICENSE-MIT)
+### Text 66 (LICENSE-MIT)
 
 Used by (3):
 
@@ -5170,7 +5141,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 68 (LICENSE-THIRD-PARTY)
+### Text 67 (LICENSE-THIRD-PARTY)
 
 Used by (1):
 
@@ -5772,7 +5743,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 69 (LICENSE-MIT)
+### Text 68 (LICENSE-MIT)
 
 Used by (1):
 
@@ -5806,7 +5777,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 70 (LICENSE-MIT)
+### Text 69 (LICENSE-MIT)
 
 Used by (1):
 
@@ -5840,7 +5811,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 71 (LICENSE)
+### Text 70 (LICENSE)
 
 Used by (2):
 
@@ -6223,7 +6194,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
   defined by the Mozilla Public License, v. 2.0.
 ```
 
-### Text 72 (LICENSE)
+### Text 71 (LICENSE)
 
 Used by (1):
 
@@ -6251,7 +6222,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 73 (LICENSE-APACHE)
+### Text 72 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -6461,7 +6432,7 @@ Apache License
    limitations under the License.
 ```
 
-### Text 74 (LICENSE-MIT)
+### Text 73 (LICENSE-MIT)
 
 Used by (1):
 
@@ -6475,7 +6446,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 75 (LICENSE)
+### Text 74 (LICENSE)
 
 Used by (6):
 
@@ -6510,7 +6481,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 76 (LICENSE)
+### Text 75 (LICENSE)
 
 Used by (1):
 
@@ -6540,7 +6511,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 77 (LICENSE)
+### Text 76 (LICENSE)
 
 Used by (1):
 
@@ -6571,7 +6542,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 78 (LICENSE-MIT)
+### Text 77 (LICENSE-MIT)
 
 Used by (1):
 
@@ -6599,7 +6570,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 79 (LICENSE-Apache)
+### Text 78 (LICENSE-Apache)
 
 Used by (1):
 
@@ -6810,7 +6781,7 @@ Used by (1):
    limitations under the License.
 ```
 
-### Text 80 (LICENSE)
+### Text 79 (LICENSE)
 
 Used by (2):
 
@@ -6841,7 +6812,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 81 (LICENSE-MIT)
+### Text 80 (LICENSE-MIT)
 
 Used by (1):
 
@@ -6875,7 +6846,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 82 (LICENSE-MIT)
+### Text 81 (LICENSE-MIT)
 
 Used by (1):
 
@@ -6910,7 +6881,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 83 (LICENSE-MIT)
+### Text 82 (LICENSE-MIT)
 
 Used by (2):
 
@@ -6939,7 +6910,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 84 (LICENSE-APACHE)
+### Text 83 (LICENSE-APACHE)
 
 Used by (2):
 
@@ -7123,7 +7094,7 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
    of your accepting any such warranty or additional liability.
 ```
 
-### Text 85 (LICENSE-APACHE)
+### Text 84 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -7205,7 +7176,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 86 (LICENSE-MIT)
+### Text 85 (LICENSE-MIT)
 
 Used by (1):
 
@@ -7233,7 +7204,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 87 (LICENSE)
+### Text 86 (LICENSE)
 
 Used by (1):
 
@@ -7269,7 +7240,7 @@ derived from the "nipper" project (https://github.com/importcjj/nipper),
 developed by Chen Jiaju, licensed under the MIT License and the Apache License 2.0 (dual licensed).
 ```
 
-### Text 88 (LICENSE)
+### Text 87 (LICENSE)
 
 Used by (2):
 
@@ -7480,7 +7451,7 @@ Apache License
    limitations under the License.
 ```
 
-### Text 89 (LICENSE-LIBM-MIT)
+### Text 88 (LICENSE-LIBM-MIT)
 
 Used by (1):
 
@@ -7540,7 +7511,7 @@ have been licensed under extremely permissive terms.
 ------------------------------------------------------------------------------
 ```
 
-### Text 90 (LICENSE)
+### Text 89 (LICENSE)
 
 Used by (1):
 
@@ -7922,7 +7893,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
   defined by the Mozilla Public License, v. 2.0.
 ```
 
-### Text 91 (LICENSE)
+### Text 90 (LICENSE)
 
 Used by (1):
 
@@ -8052,7 +8023,7 @@ express Statement of Purpose.
     this CC0 or use of the Work.
 ```
 
-### Text 92 (LICENSE-APACHE, LICENSE-APACHE.md, LICENSE-APACHE.txt)
+### Text 91 (LICENSE-APACHE, LICENSE-APACHE.md, LICENSE-APACHE.txt)
 
 Used by (6):
 
@@ -8268,7 +8239,7 @@ Used by (6):
    limitations under the License.
 ```
 
-### Text 93 (LICENSE-MIT)
+### Text 92 (LICENSE-MIT)
 
 Used by (1):
 
@@ -8298,7 +8269,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 94 (LICENSE-MIT)
+### Text 93 (LICENSE-MIT)
 
 Used by (2):
 
@@ -8333,7 +8304,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 95 (LICENSE-WHATWG)
+### Text 94 (LICENSE-WHATWG)
 
 Used by (1):
 
@@ -8368,7 +8339,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### Text 96 (LICENSE-MIT)
+### Text 95 (LICENSE-MIT)
 
 Used by (1):
 
@@ -8402,7 +8373,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 97 (LICENSE-MIT)
+### Text 96 (LICENSE-MIT)
 
 Used by (1):
 
@@ -8436,7 +8407,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 98 (LICENSE.BSD)
+### Text 97 (LICENSE.BSD)
 
 Used by (1):
 
@@ -8466,7 +8437,7 @@ ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### Text 99 (LICENSE-MIT)
+### Text 98 (LICENSE-MIT)
 
 Used by (2):
 
@@ -8501,7 +8472,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 100 (LICENSE)
+### Text 99 (LICENSE)
 
 Used by (1):
 
@@ -8531,7 +8502,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 101 (LICENSE-MIT)
+### Text 100 (LICENSE-MIT)
 
 Used by (1):
 
@@ -8565,7 +8536,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 102 (LICENSE-MIT)
+### Text 101 (LICENSE-MIT)
 
 Used by (1):
 
@@ -8599,7 +8570,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 103 (LICENSE)
+### Text 102 (LICENSE)
 
 Used by (1):
 
@@ -8627,7 +8598,7 @@ the following restrictions:
 3. This notice may not be removed or altered from any source distribution.
 ```
 
-### Text 104 (LICENSE-MIT)
+### Text 103 (LICENSE-MIT)
 
 Used by (3):
 
@@ -8657,7 +8628,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 105 (LICENSE-MIT)
+### Text 104 (LICENSE-MIT)
 
 Used by (1):
 
@@ -8691,7 +8662,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 106 (LICENSE-APACHE)
+### Text 105 (LICENSE-APACHE)
 
 Used by (9):
 
@@ -8910,7 +8881,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 107 (LICENSE-MIT)
+### Text 106 (LICENSE-MIT)
 
 Used by (9):
 
@@ -8953,7 +8924,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 108 (LICENSE)
+### Text 107 (LICENSE)
 
 Used by (1):
 
@@ -8983,7 +8954,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 109 (LICENSE-MIT)
+### Text 108 (LICENSE-MIT)
 
 Used by (1):
 
@@ -9018,7 +8989,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 110 (LICENSE-APACHE)
+### Text 109 (LICENSE-APACHE)
 
 Used by (3):
 
@@ -9230,7 +9201,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 111 (LICENSE-MIT)
+### Text 110 (LICENSE-MIT)
 
 Used by (1):
 
@@ -9265,7 +9236,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 112 (LICENSE-MIT)
+### Text 111 (LICENSE-MIT)
 
 Used by (1):
 
@@ -9300,7 +9271,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 113 (LICENSE)
+### Text 112 (LICENSE)
 
 Used by (1):
 
@@ -9334,7 +9305,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 114 (LICENSE-MIT)
+### Text 113 (LICENSE-MIT)
 
 Used by (3):
 
@@ -9370,7 +9341,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 115 (LICENSE-MIT)
+### Text 114 (LICENSE-MIT)
 
 Used by (1):
 
@@ -9404,7 +9375,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 116 (LICENSE-MIT)
+### Text 115 (LICENSE-MIT)
 
 Used by (1):
 
@@ -9433,7 +9404,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 117 (LICENSE)
+### Text 116 (LICENSE)
 
 Used by (1):
 
@@ -9464,7 +9435,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 118 (LICENSE-MIT)
+### Text 117 (LICENSE-MIT)
 
 Used by (3):
 
@@ -9500,7 +9471,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 119 (LICENSE-APACHE)
+### Text 118 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -9710,7 +9681,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 120 (LICENSE-MIT)
+### Text 119 (LICENSE-MIT)
 
 Used by (1):
 
@@ -9744,7 +9715,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 121 (LICENSE)
+### Text 120 (LICENSE)
 
 Used by (1):
 
@@ -9778,7 +9749,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 122 (LICENSE)
+### Text 121 (LICENSE)
 
 Used by (1):
 
@@ -9812,7 +9783,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 123 (LICENSE-MIT)
+### Text 122 (LICENSE-MIT)
 
 Used by (1):
 
@@ -9841,7 +9812,7 @@ THE SOFTWARE.
 
 ```
 
-### Text 124 (LICENSE-APACHE)
+### Text 123 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -10051,7 +10022,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 125 (LICENSE-MIT)
+### Text 124 (LICENSE-MIT)
 
 Used by (1):
 
@@ -10079,7 +10050,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 126 (LICENSE-APACHE)
+### Text 125 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -10289,7 +10260,7 @@ Apache License
    limitations under the License.
 ```
 
-### Text 127 (LICENSE-MIT)
+### Text 126 (LICENSE-MIT)
 
 Used by (1):
 
@@ -10319,7 +10290,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 128 (LICENSE-MIT)
+### Text 127 (LICENSE-MIT)
 
 Used by (1):
 
@@ -10353,7 +10324,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 129 (LICENSE)
+### Text 128 (LICENSE)
 
 Used by (1):
 
@@ -10381,7 +10352,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 130 (LICENSE-MIT)
+### Text 129 (LICENSE-MIT)
 
 Used by (2):
 
@@ -10416,7 +10387,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 131 (LICENSE-ISC)
+### Text 130 (LICENSE-ISC)
 
 Used by (2):
 
@@ -10441,7 +10412,7 @@ ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-### Text 132 (LICENSE.md)
+### Text 131 (LICENSE.md)
 
 Used by (1):
 
@@ -10472,7 +10443,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### Text 133 (LICENSE)
+### Text 132 (LICENSE)
 
 Used by (1):
 
@@ -10500,11 +10471,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 134 (LICENSE)
+### Text 133 (LICENSE)
 
 Used by (1):
 
-- i18next 27.1.2
+- i18next 27.2.4
 
 ```
 The MIT License (MIT)
@@ -10530,7 +10501,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 135 (LICENSE-APACHE)
+### Text 134 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -10740,7 +10711,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 136 (LICENSE-MIT)
+### Text 135 (LICENSE-MIT)
 
 Used by (1):
 
@@ -10774,7 +10745,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 137 (LICENSE)
+### Text 136 (LICENSE)
 
 Used by (1):
 
@@ -10804,7 +10775,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 138 (LICENSE)
+### Text 137 (LICENSE)
 
 Used by (18):
 
@@ -10876,7 +10847,7 @@ Portions of ICU4X may have been adapted from ICU4C and/or ICU4J.
 ICU 1.8.1 to ICU 57.1 © 1995-2016 International Business Machines Corporation and others.
 ```
 
-### Text 139 (LICENSE)
+### Text 138 (LICENSE)
 
 Used by (1):
 
@@ -10904,7 +10875,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 140 (LICENSE-MIT)
+### Text 139 (LICENSE-MIT)
 
 Used by (3):
 
@@ -10940,7 +10911,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 141 (LICENSE-MIT)
+### Text 140 (LICENSE-MIT)
 
 Used by (1):
 
@@ -10974,7 +10945,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 142 (LICENSE-MIT)
+### Text 141 (LICENSE-MIT)
 
 Used by (2):
 
@@ -11009,7 +10980,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 143 (LICENSE)
+### Text 142 (LICENSE)
 
 Used by (1):
 
@@ -11039,7 +11010,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 144 (LICENSE-MIT)
+### Text 143 (LICENSE-MIT)
 
 Used by (1):
 
@@ -11055,7 +11026,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 145 (LICENSE-APACHE)
+### Text 144 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -11265,7 +11236,7 @@ Used by (1):
    limitations under the License.
 ```
 
-### Text 146 (LICENSE)
+### Text 145 (LICENSE)
 
 Used by (1):
 
@@ -11295,7 +11266,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 147 (LICENSE-MIT)
+### Text 146 (LICENSE-MIT)
 
 Used by (1):
 
@@ -11325,7 +11296,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 148 (LICENSE)
+### Text 147 (LICENSE)
 
 Used by (1):
 
@@ -11355,7 +11326,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 149 (LICENSE.md)
+### Text 148 (LICENSE.md)
 
 Used by (1):
 
@@ -11387,7 +11358,7 @@ SOFTWARE.
 [others]: https://github.com/json5/json5/contributors
 ```
 
-### Text 150 (LICENSE-MIT)
+### Text 149 (LICENSE-MIT)
 
 Used by (1):
 
@@ -11417,7 +11388,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 151 (LICENSE-APACHE)
+### Text 150 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -11627,7 +11598,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 152 (LICENSE-MIT)
+### Text 151 (LICENSE-MIT)
 
 Used by (1):
 
@@ -11655,7 +11626,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 153 (LICENSE-APACHE)
+### Text 152 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -11865,7 +11836,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 154 (LICENSE-MIT)
+### Text 153 (LICENSE-MIT)
 
 Used by (1):
 
@@ -11899,7 +11870,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 155 (LICENSE-MIT)
+### Text 154 (LICENSE-MIT)
 
 Used by (1):
 
@@ -11933,7 +11904,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 156 (LICENSE)
+### Text 155 (LICENSE)
 
 Used by (1):
 
@@ -11962,7 +11933,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 157 (LICENSE-MIT)
+### Text 156 (LICENSE-MIT)
 
 Used by (1):
 
@@ -11996,7 +11967,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 158 (LICENSE-MIT)
+### Text 157 (LICENSE-MIT)
 
 Used by (4):
 
@@ -12033,7 +12004,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 159 (LICENSE)
+### Text 158 (LICENSE)
 
 Used by (1):
 
@@ -12063,7 +12034,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 160 (LICENSE)
+### Text 159 (LICENSE)
 
 Used by (1):
 
@@ -12091,7 +12062,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 161 (LICENSE.httprouter)
+### Text 160 (LICENSE.httprouter)
 
 Used by (1):
 
@@ -12129,7 +12100,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### Text 162 (LICENSE)
+### Text 161 (LICENSE)
 
 Used by (1):
 
@@ -12159,7 +12130,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 163 (LICENSE-MIT)
+### Text 162 (LICENSE-MIT)
 
 Used by (3):
 
@@ -12198,7 +12169,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 164 (LICENSE-MIT)
+### Text 163 (LICENSE-MIT)
 
 Used by (1):
 
@@ -12227,7 +12198,7 @@ THE SOFTWARE.
 
 ```
 
-### Text 165 (LICENSE.md)
+### Text 164 (LICENSE.md)
 
 Used by (1):
 
@@ -12273,7 +12244,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### Text 166 (LICENSE)
+### Text 165 (LICENSE)
 
 Used by (1):
 
@@ -12341,7 +12312,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 167 (LICENSE-ZLIB.md)
+### Text 166 (LICENSE-ZLIB.md)
 
 Used by (1):
 
@@ -12364,7 +12335,7 @@ Permission is granted to anyone to use this software for any purpose, including 
 3. This notice may not be removed or altered from any source distribution.
 ```
 
-### Text 168 (LICENSE)
+### Text 167 (LICENSE)
 
 Used by (1):
 
@@ -12398,7 +12369,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 169 (LICENSE-MIT.md)
+### Text 168 (LICENSE-MIT.md)
 
 Used by (1):
 
@@ -12431,7 +12402,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 170 (LICENSE)
+### Text 169 (LICENSE)
 
 Used by (1):
 
@@ -12459,7 +12430,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 171 (LICENSE-APACHE)
+### Text 170 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -12669,7 +12640,7 @@ Used by (1):
    limitations under the License.
 ```
 
-### Text 172 (LICENSE-MIT)
+### Text 171 (LICENSE-MIT)
 
 Used by (1):
 
@@ -12699,7 +12670,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 173 (NOTICE)
+### Text 172 (NOTICE)
 
 Used by (1):
 
@@ -12722,7 +12693,7 @@ These files were ported from the Java Caffeine library and are not dual-licensed
 Please refer to the LICENSE-APACHE file for more details on the Apache License 2.0.
 ```
 
-### Text 174 (LICENSE.md)
+### Text 173 (LICENSE.md)
 
 Used by (2):
 
@@ -12758,7 +12729,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### Text 175 (LICENSE-APACHE.md)
+### Text 174 (LICENSE-APACHE.md)
 
 Used by (2):
 
@@ -12969,7 +12940,7 @@ Used by (2):
    limitations under the License.
 ```
 
-### Text 176 (LICENSE-MIT)
+### Text 175 (LICENSE-MIT)
 
 Used by (2):
 
@@ -13000,7 +12971,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 177 (LICENSE.spdx)
+### Text 176 (LICENSE.spdx)
 
 Used by (1):
 
@@ -13028,7 +12999,7 @@ PackageDownloadLocation: git+ssh://github.com/tauri-apps/muda.git
 Creator: Person: Daniel Thompson-Yvetot
 ```
 
-### Text 178 (LICENSE-MIT)
+### Text 177 (LICENSE-MIT)
 
 Used by (1):
 
@@ -13062,7 +13033,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 179 (LICENSE)
+### Text 178 (LICENSE)
 
 Used by (1):
 
@@ -13092,7 +13063,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 180 (LICENSE)
+### Text 179 (LICENSE)
 
 Used by (1):
 
@@ -13121,7 +13092,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 181 (LICENSE)
+### Text 180 (LICENSE)
 
 Used by (1):
 
@@ -13152,7 +13123,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 182 (LICENSE-MIT)
+### Text 181 (LICENSE-MIT)
 
 Used by (1):
 
@@ -13180,7 +13151,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 183 (LICENSE.md)
+### Text 182 (LICENSE.md)
 
 Used by (1):
 
@@ -13214,7 +13185,7 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 184 (LICENSE.txt)
+### Text 183 (LICENSE.txt)
 
 Used by (1):
 
@@ -13596,7 +13567,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
   defined by the Mozilla Public License, v. 2.0.
 ```
 
-### Text 185 (LICENSE-MIT)
+### Text 184 (LICENSE-MIT)
 
 Used by (1):
 
@@ -13630,7 +13601,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 186 (LICENSE-THIRD-PARTY)
+### Text 185 (LICENSE-THIRD-PARTY)
 
 Used by (1):
 
@@ -13648,7 +13619,7 @@ option. All files in the project carrying such notice may not be
 copied, modified, or distributed except according to those terms.
 ```
 
-### Text 187 (LICENSE.md)
+### Text 186 (LICENSE.md)
 
 Used by (1):
 
@@ -13678,7 +13649,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 188 (LICENSE)
+### Text 187 (LICENSE)
 
 Used by (4):
 
@@ -13710,7 +13681,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 189 (LICENCE)
+### Text 188 (LICENCE)
 
 Used by (1):
 
@@ -13738,7 +13709,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 190 (LICENSE-MIT)
+### Text 189 (LICENSE-MIT)
 
 Used by (1):
 
@@ -13772,7 +13743,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 191 (LICENSE-MIT)
+### Text 190 (LICENSE-MIT)
 
 Used by (1):
 
@@ -13800,7 +13771,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 192 (LICENSE-Apache)
+### Text 191 (LICENSE-Apache)
 
 Used by (1):
 
@@ -14011,7 +13982,7 @@ Used by (1):
    limitations under the License.
 ```
 
-### Text 193 (LICENSE)
+### Text 192 (LICENSE)
 
 Used by (1):
 
@@ -14041,7 +14012,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 194 (LICENSE)
+### Text 193 (LICENSE)
 
 Used by (1):
 
@@ -14068,7 +14039,7 @@ This product bundles QR Code Generator, which is available under a
 "MIT" license. For details, see src/third-party/qrcodegen.
 ```
 
-### Text 195 (LICENSE-MIT.md)
+### Text 194 (LICENSE-MIT.md)
 
 Used by (1):
 
@@ -14100,7 +14071,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 196 (LICENSE-MIT)
+### Text 195 (LICENSE-MIT)
 
 Used by (1):
 
@@ -14135,7 +14106,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 197 (LICENSE-APACHE)
+### Text 196 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -14320,7 +14291,7 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 END OF TERMS AND CONDITIONS
 ```
 
-### Text 198 (LICENSE-APACHE)
+### Text 197 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -14516,7 +14487,7 @@ APPENDIX: How to apply the Apache License to your work.
    identification within third-party archives.
 ```
 
-### Text 199 (LICENSE-MIT)
+### Text 198 (LICENSE-MIT)
 
 Used by (1):
 
@@ -14550,7 +14521,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 200 (LICENSE-MIT.md)
+### Text 199 (LICENSE-MIT.md)
 
 Used by (1):
 
@@ -14580,7 +14551,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 201 (LICENSE-ZLIB.md)
+### Text 200 (LICENSE-ZLIB.md)
 
 Used by (1):
 
@@ -14600,7 +14571,7 @@ Permission is granted to anyone to use this software for any purpose, including 
 3. This notice may not be removed or altered from any source distribution.
 ```
 
-### Text 202 (LICENSE)
+### Text 201 (LICENSE)
 
 Used by (1):
 
@@ -14823,7 +14794,7 @@ Apache License, version 2.0
    END OF TERMS AND CONDITIONS
 ```
 
-### Text 203 (LICENSE)
+### Text 202 (LICENSE)
 
 Used by (4):
 
@@ -14856,11 +14827,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 204 (LICENSE)
+### Text 203 (LICENSE)
 
 Used by (1):
 
-- react-i18next 18.0.1
+- react-i18next 18.0.3
 
 ```
 The MIT License (MIT)
@@ -14887,7 +14858,7 @@ SOFTWARE.
 
 ```
 
-### Text 205 (LICENSE-APACHE)
+### Text 204 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -15097,7 +15068,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 206 (LICENSE-MIT)
+### Text 205 (LICENSE-MIT)
 
 Used by (1):
 
@@ -15126,7 +15097,7 @@ THE SOFTWARE.
 
 ```
 
-### Text 207 (LICENSE)
+### Text 206 (LICENSE)
 
 Used by (1):
 
@@ -15156,7 +15127,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 208 (LICENSE-BoringSSL)
+### Text 207 (LICENSE-BoringSSL)
 
 Used by (1):
 
@@ -15437,7 +15408,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### Text 209 (LICENSE)
+### Text 208 (LICENSE)
 
 Used by (1):
 
@@ -15455,7 +15426,7 @@ See src/polyfill/once_cell/LICENSE-APACHE and src/polyfill/once_cell/LICENSE-MIT
 for the license to code that was sourced from the once_cell project.
 ```
 
-### Text 210 (LICENSE-other-bits)
+### Text 209 (LICENSE-other-bits)
 
 Used by (1):
 
@@ -15477,7 +15448,7 @@ OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN
 CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ```
 
-### Text 211 (LICENSE)
+### Text 210 (LICENSE)
 
 Used by (2):
 
@@ -15703,11 +15674,11 @@ CC-BY-4.0. See https://creativecommons.org/licenses/by/4.0/legalcode for
 the full license text.
 ```
 
-### Text 212 (LICENSE)
+### Text 211 (LICENSE)
 
 Used by (1):
 
-- rquickjs 0.14.0
+- rquickjs 0.15.0
 
 ```
 MIT License
@@ -15734,7 +15705,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 213 (LICENSE-MIT)
+### Text 212 (LICENSE-MIT)
 
 Used by (1):
 
@@ -15766,7 +15737,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 214 (LICENSE-APACHE)
+### Text 213 (LICENSE-APACHE)
 
 Used by (2):
 
@@ -15952,7 +15923,7 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 END OF TERMS AND CONDITIONS
 ```
 
-### Text 215 (LICENSE-Apache-2.0_WITH_LLVM-exception)
+### Text 214 (LICENSE-Apache-2.0_WITH_LLVM-exception)
 
 Used by (1):
 
@@ -16181,7 +16152,7 @@ Software.
 
 ```
 
-### Text 216 (LICENSE-APACHE)
+### Text 215 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -16391,7 +16362,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 217 (LICENSE-MIT)
+### Text 216 (LICENSE-MIT)
 
 Used by (1):
 
@@ -16425,7 +16396,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 218 (LICENSE-MIT)
+### Text 217 (LICENSE-MIT)
 
 Used by (1):
 
@@ -16455,7 +16426,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 219 (LICENSE-APACHE)
+### Text 218 (LICENSE-APACHE)
 
 Used by (7):
 
@@ -16671,7 +16642,7 @@ Used by (7):
    limitations under the License.
 ```
 
-### Text 220 (LICENSE)
+### Text 219 (LICENSE)
 
 Used by (1):
 
@@ -16699,7 +16670,7 @@ The files under third-party/chromium are licensed as described in
 third-party/chromium/LICENSE.
 ```
 
-### Text 221 (LICENSE-BOOST)
+### Text 220 (LICENSE-BOOST)
 
 Used by (1):
 
@@ -16731,7 +16702,7 @@ ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 222 (LICENSE-MIT)
+### Text 221 (LICENSE-MIT)
 
 Used by (1):
 
@@ -16761,7 +16732,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 223 (LICENSE)
+### Text 222 (LICENSE)
 
 Used by (5):
 
@@ -16795,7 +16766,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 224 (LICENSE-MIT)
+### Text 223 (LICENSE-MIT)
 
 Used by (1):
 
@@ -16829,7 +16800,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 225 (LICENSE-MIT)
+### Text 224 (LICENSE-MIT)
 
 Used by (2):
 
@@ -16859,7 +16830,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 226 (LICENSE-MIT)
+### Text 225 (LICENSE-MIT)
 
 Used by (1):
 
@@ -16893,7 +16864,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 227 (LICENSE-MIT)
+### Text 226 (LICENSE-MIT)
 
 Used by (2):
 
@@ -16928,7 +16899,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 228 (LICENSE-MIT)
+### Text 227 (LICENSE-MIT)
 
 Used by (2):
 
@@ -16959,7 +16930,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 229 (LICENSE-MIT)
+### Text 228 (LICENSE-MIT)
 
 Used by (1):
 
@@ -16995,7 +16966,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 230 (LICENSE)
+### Text 229 (LICENSE)
 
 Used by (1):
 
@@ -17023,7 +16994,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 231 (LICENSE-MIT)
+### Text 230 (LICENSE-MIT)
 
 Used by (1):
 
@@ -17057,7 +17028,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 232 (LICENSE.md)
+### Text 231 (LICENSE.md)
 
 Used by (1):
 
@@ -17087,7 +17058,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 233 (COPYING)
+### Text 232 (COPYING)
 
 Used by (1):
 
@@ -17103,7 +17074,7 @@ http://www.apache.org/licenses/LICENSE-2.0> or the MIT license
 option.
 ```
 
-### Text 234 (LICENSE)
+### Text 233 (LICENSE)
 
 Used by (1):
 
@@ -17137,7 +17108,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 235 (LICENSE-MIT)
+### Text 234 (LICENSE-MIT)
 
 Used by (1):
 
@@ -17171,7 +17142,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 236 (LICENSE-MIT)
+### Text 235 (LICENSE-MIT)
 
 Used by (1):
 
@@ -17205,7 +17176,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 237 (LICENSE)
+### Text 236 (LICENSE)
 
 Used by (1):
 
@@ -17237,7 +17208,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 238 (LICENSE)
+### Text 237 (LICENSE)
 
 Used by (1):
 
@@ -17265,7 +17236,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 239 (LICENSE)
+### Text 238 (LICENSE)
 
 Used by (1):
 
@@ -17303,7 +17274,7 @@ NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. 
 ```
 
-### Text 240 (LICENSE-APACHE)
+### Text 239 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -17513,7 +17484,7 @@ Used by (1):
    limitations under the License.
 ```
 
-### Text 241 (LICENSE-MIT)
+### Text 240 (LICENSE-MIT)
 
 Used by (1):
 
@@ -17541,7 +17512,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 242 (LICENSE)
+### Text 241 (LICENSE)
 
 Used by (1):
 
@@ -17557,7 +17528,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 243 (LICENSE-MIT)
+### Text 242 (LICENSE-MIT)
 
 Used by (1):
 
@@ -17587,7 +17558,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 244 (LICENSE-MIT)
+### Text 243 (LICENSE-MIT)
 
 Used by (3):
 
@@ -17623,7 +17594,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 245 (LICENSE)
+### Text 244 (LICENSE)
 
 Used by (1):
 
@@ -17654,7 +17625,7 @@ SOFTWARE.
 
 ```
 
-### Text 246 (LICENSE-MIT)
+### Text 245 (LICENSE-MIT)
 
 Used by (1):
 
@@ -17684,7 +17655,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 247 (LICENSE-APACHE)
+### Text 246 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -17706,7 +17677,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 248 (LICENSE.spdx)
+### Text 247 (LICENSE.spdx)
 
 Used by (1):
 
@@ -17733,7 +17704,7 @@ PackageDownloadLocation: git+ssh://github.com/tauri-apps/tao.git
 Creator: Person: Daniel Thompson-Yvetot
 ```
 
-### Text 249 (LICENSE-MIT)
+### Text 248 (LICENSE-MIT)
 
 Used by (1):
 
@@ -17767,7 +17738,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 250 (LICENSE_APACHE-2.0)
+### Text 249 (LICENSE_APACHE-2.0)
 
 Used by (6):
 
@@ -17958,7 +17929,7 @@ Used by (6):
    END OF TERMS AND CONDITIONS
 ```
 
-### Text 251 (LICENSE_MIT)
+### Text 250 (LICENSE_MIT)
 
 Used by (5):
 
@@ -17992,7 +17963,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 252 (LICENSE_MIT)
+### Text 251 (LICENSE_MIT)
 
 Used by (1):
 
@@ -18022,7 +17993,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 253 (LICENSE-MIT)
+### Text 252 (LICENSE-MIT)
 
 Used by (2):
 
@@ -18057,7 +18028,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 254 (LICENSE-MIT)
+### Text 253 (LICENSE-MIT)
 
 Used by (1):
 
@@ -18091,7 +18062,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 255 (LICENSE-APACHE)
+### Text 254 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -18301,7 +18272,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 256 (LICENSE-MIT)
+### Text 255 (LICENSE-MIT)
 
 Used by (3):
 
@@ -18331,7 +18302,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 257 (LICENSE-MIT.md)
+### Text 256 (LICENSE-MIT.md)
 
 Used by (1):
 
@@ -18345,7 +18316,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 258 (LICENSE-MIT.md)
+### Text 257 (LICENSE-MIT.md)
 
 Used by (1):
 
@@ -18375,7 +18346,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 259 (LICENSE-ZLIB.md)
+### Text 258 (LICENSE-ZLIB.md)
 
 Used by (1):
 
@@ -18404,7 +18375,7 @@ freely, subject to the following restrictions:
 
 ```
 
-### Text 260 (LICENSE-APACHE.md)
+### Text 259 (LICENSE-APACHE.md)
 
 Used by (1):
 
@@ -18615,7 +18586,7 @@ Used by (1):
 
 ```
 
-### Text 261 (LICENSE)
+### Text 260 (LICENSE)
 
 Used by (2):
 
@@ -18646,7 +18617,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 262 (LICENSE-MIT)
+### Text 261 (LICENSE-MIT)
 
 Used by (1):
 
@@ -18676,7 +18647,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 263 (LICENSE)
+### Text 262 (LICENSE)
 
 Used by (1):
 
@@ -18707,7 +18678,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 264 (LICENSE-APACHE)
+### Text 263 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -18917,7 +18888,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 265 (LICENSE-MIT)
+### Text 264 (LICENSE-MIT)
 
 Used by (1):
 
@@ -18951,7 +18922,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 266 (LICENSE)
+### Text 265 (LICENSE)
 
 Used by (1):
 
@@ -18980,7 +18951,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 267 (LICENSE)
+### Text 266 (LICENSE)
 
 Used by (3):
 
@@ -19016,7 +18987,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 268 (LICENSE)
+### Text 267 (LICENSE)
 
 Used by (1):
 
@@ -19050,7 +19021,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 269 (LICENSE)
+### Text 268 (LICENSE)
 
 Used by (5):
 
@@ -19088,7 +19059,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 270 (LICENSE.spdx)
+### Text 269 (LICENSE.spdx)
 
 Used by (1):
 
@@ -19116,7 +19087,7 @@ PackageDownloadLocation: git+ssh://github.com/tauri-apps/tray-icon.git
 Creator: Person: Daniel Thompson-Yvetot
 ```
 
-### Text 271 (LICENSE)
+### Text 270 (LICENSE)
 
 Used by (1):
 
@@ -19146,7 +19117,7 @@ THE SOFTWARE.
 
 ```
 
-### Text 272 (LICENSE.txt)
+### Text 271 (LICENSE.txt)
 
 Used by (1):
 
@@ -19167,7 +19138,7 @@ OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 ```
 
-### Text 273 (LICENSE-MIT)
+### Text 272 (LICENSE-MIT)
 
 Used by (1):
 
@@ -19196,7 +19167,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 274 (LICENSE-APACHE)
+### Text 273 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -19406,7 +19377,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 275 (LICENSE-MIT)
+### Text 274 (LICENSE-MIT)
 
 Used by (1):
 
@@ -19436,7 +19407,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 276 (LICENSE)
+### Text 275 (LICENSE)
 
 Used by (1):
 
@@ -19446,7 +19417,7 @@ Used by (1):
 MIT OR Apache-2.0
 ```
 
-### Text 277 (LICENSE.txt)
+### Text 276 (LICENSE.txt)
 
 Used by (1):
 
@@ -19510,7 +19481,7 @@ If the Work includes a "NOTICE" text file as part of its distribution, then any 
 END OF TERMS AND CONDITIONS
 ```
 
-### Text 278 (LICENSE)
+### Text 277 (LICENSE)
 
 Used by (1):
 
@@ -19540,7 +19511,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 279 (LICENSE-UNICODE)
+### Text 278 (LICENSE-UNICODE)
 
 Used by (1):
 
@@ -19588,7 +19559,7 @@ dealings in these Data Files or Software without prior written
 authorization of the copyright holder.
 ```
 
-### Text 280 (LICENSE.txt)
+### Text 279 (LICENSE.txt)
 
 Used by (1):
 
@@ -19610,7 +19581,7 @@ Used by (1):
 // OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ```
 
-### Text 281 (LICENSE-MIT)
+### Text 280 (LICENSE-MIT)
 
 Used by (1):
 
@@ -19640,7 +19611,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 282 (LICENSE-MIT.txt)
+### Text 281 (LICENSE-MIT.txt)
 
 Used by (1):
 
@@ -19656,7 +19627,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 283 (LICENSE)
+### Text 282 (LICENSE)
 
 Used by (1):
 
@@ -19685,7 +19656,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 284 (LICENSE)
+### Text 283 (LICENSE)
 
 Used by (1):
 
@@ -19715,7 +19686,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 285 (LICENSE-MIT)
+### Text 284 (LICENSE-MIT)
 
 Used by (1):
 
@@ -19749,7 +19720,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 286 (LICENSE-MIT)
+### Text 285 (LICENSE-MIT)
 
 Used by (1):
 
@@ -19784,7 +19755,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 287 (LICENSE.md)
+### Text 286 (LICENSE.md)
 
 Used by (1):
 
@@ -19802,7 +19773,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 288 (LICENSE)
+### Text 287 (LICENSE)
 
 Used by (1):
 
@@ -19830,7 +19801,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ```
 
-### Text 289 (LICENSE)
+### Text 288 (LICENSE)
 
 Used by (1):
 
@@ -19859,7 +19830,7 @@ THE SOFTWARE.
 
 ```
 
-### Text 290 (LICENSE-APACHE)
+### Text 289 (LICENSE-APACHE)
 
 Used by (1):
 
@@ -20069,7 +20040,7 @@ Used by (1):
    limitations under the License.
 ```
 
-### Text 291 (LICENSE-MIT)
+### Text 290 (LICENSE-MIT)
 
 Used by (1):
 
@@ -20099,7 +20070,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 292 (LICENSE)
+### Text 291 (LICENSE)
 
 Used by (2):
 
@@ -20170,7 +20141,7 @@ of Data, including for example machine learning models and models'
 insights.
 ```
 
-### Text 293 (LICENSE-MIT)
+### Text 292 (LICENSE-MIT)
 
 Used by (1):
 
@@ -20200,7 +20171,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 294 (LICENSE.spdx)
+### Text 293 (LICENSE.spdx)
 
 Used by (1):
 
@@ -20228,7 +20199,7 @@ PackageDownloadLocation: git+ssh://github.com/tauri-apps/window-vibrancy.git
 Creator: Person: Daniel Thompson-Yvetot
 ```
 
-### Text 295 (LICENSE-MIT)
+### Text 294 (LICENSE-MIT)
 
 Used by (1):
 
@@ -20255,7 +20226,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 296 (LICENSE.spdx)
+### Text 295 (LICENSE.spdx)
 
 Used by (1):
 
@@ -20284,7 +20255,7 @@ PackageDownloadLocation: git+ssh://github.com/tauri-apps/wry.git
 Creator: Person: Daniel Thompson-Yvetot
 ```
 
-### Text 297 (LICENSE-MIT)
+### Text 296 (LICENSE-MIT)
 
 Used by (1):
 
@@ -20314,7 +20285,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 298 (LICENSE-MIT)
+### Text 297 (LICENSE-MIT)
 
 Used by (1):
 
@@ -20330,7 +20301,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 299 (LICENSE-MIT)
+### Text 298 (LICENSE-MIT)
 
 Used by (1):
 
@@ -20364,7 +20335,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 300 (LICENSE)
+### Text 299 (LICENSE)
 
 Used by (1):
 
@@ -20394,7 +20365,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 301 (LICENSE)
+### Text 300 (LICENSE)
 
 Used by (1):
 
@@ -20422,7 +20393,7 @@ freely, subject to the following restrictions:
 3. This notice may not be removed or altered from any source distribution.
 ```
 
-### Text 302 (LICENSE)
+### Text 301 (LICENSE)
 
 Used by (3):
 
@@ -20461,7 +20432,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### Text 303 (LICENSE.BSD-3-Clause)
+### Text 302 (LICENSE.BSD-3-Clause)
 
 Used by (1):
 
@@ -20502,7 +20473,7 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### Text 304 (LICENSE-ZLIB)
+### Text 303 (LICENSE-ZLIB)
 
 Used by (2):
 
@@ -20531,7 +20502,7 @@ freely, subject to the following restrictions:
 3. This notice may not be removed or altered from any source distribution.
 ```
 
-### Text 305 (LICENSE-MIT)
+### Text 304 (LICENSE-MIT)
 
 Used by (2):
 
@@ -20562,7 +20533,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 306 (LICENSE) [supplied / 補った全文]
+### Text 305 (LICENSE) [supplied / 補った全文]
 
 Supplied from https://github.com/dropbox/rust-alloc-no-stdlib at 0a81fd6928ea3b33c8cd484aa4575d50ffb98012 (published commit), retrieved 2026-11-16; this file is not part of the published crate package.
 
@@ -20587,7 +20558,7 @@ Redistribution and use in source and binary forms, with or without modification,
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### Text 307 (LICENSE-MIT) [supplied / 補った全文]
+### Text 306 (LICENSE-MIT) [supplied / 補った全文]
 
 Supplied from https://github.com/rusticata/asn1-rs at a20e5f7319c896737ad0f2557037817b91ad854f (published commit), retrieved 2026-11-16; this file is not part of the published crate package.
 
@@ -20625,7 +20596,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 308 (LICENSE-APACHE) [supplied / 補った全文]
+### Text 307 (LICENSE-APACHE) [supplied / 補った全文]
 
 Supplied from https://github.com/rusticata/asn1-rs at a20e5f7319c896737ad0f2557037817b91ad854f (published commit), retrieved 2026-11-16; this file is not part of the published crate package.
 
@@ -20839,7 +20810,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
-### Text 309 (LICENSE-MIT.txt) [supplied / 補った全文]
+### Text 308 (LICENSE-MIT.txt) [supplied / 補った全文]
 
 Supplied from https://github.com/madsmtm/objc2 at 8a5abacd90d5403fc0463459a35826f892b9142e (latest upstream main), retrieved 2026-11-16; this file is not part of the published crate package.
 
@@ -20902,7 +20873,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### Text 310 (LICENSE-APACHE.txt) [supplied / 補った全文]
+### Text 309 (LICENSE-APACHE.txt) [supplied / 補った全文]
 
 Supplied from https://github.com/madsmtm/objc2 at 8a5abacd90d5403fc0463459a35826f892b9142e (latest upstream main), retrieved 2026-11-16; this file is not part of the published crate package.
 
@@ -21111,7 +21082,7 @@ Used by (14):
 Copyright 2026 Mads Marquart
 ```
 
-### Text 311 (LICENSE-ZLIB.txt) [supplied / 補った全文]
+### Text 310 (LICENSE-ZLIB.txt) [supplied / 補った全文]
 
 Supplied from https://github.com/madsmtm/objc2 at 8a5abacd90d5403fc0463459a35826f892b9142e (latest upstream main), retrieved 2026-11-16; this file is not part of the published crate package.
 
@@ -21152,7 +21123,7 @@ Permission is granted to anyone to use this software for any purpose, including 
 3. This notice may not be removed or altered from any source distribution.
 ```
 
-### Text 312 (LICENSE) [supplied / 補った全文]
+### Text 311 (LICENSE) [supplied / 補った全文]
 
 Supplied from https://github.com/DelSkayn/rquickjs at d7ef5eeae702fea24c03643064de454f1c1dd4b0 (published commit), retrieved 2026-11-16; this file is not part of the published crate package.
 
@@ -21160,8 +21131,8 @@ Supplied from https://github.com/DelSkayn/rquickjs at d7ef5eeae702fea24c03643064
 
 Used by (2):
 
-- rquickjs-core 0.14.0
-- rquickjs-sys 0.14.0
+- rquickjs-core 0.15.0
+- rquickjs-sys 0.15.0
 
 ```
 MIT License
@@ -21188,7 +21159,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Text 313 (LICENSE) [supplied / 補った全文]
+### Text 312 (LICENSE) [supplied / 補った全文]
 
 Supplied from https://github.com/servo/rust-cssparser (published crate cssparser 0.37.0), retrieved 2026-11-16; this file is not part of the published crate package.
 
