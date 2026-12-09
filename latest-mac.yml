@@ -1,11 +1,11 @@
-version: 7.23.151
+version: 7.23.152
 files:
   - url: Mimicry.app.tar.gz
-    sha512: 0ZO7obvA6FH1WKsuWxFgBvR7d7kZ2JB6hDlthYDu3b+vllf3zSVpcjFGuRNZRHiRitEUJb0krYWS8O/FE2p5yA==
-    size: 10122322
-  - url: Mimicry_7.23.151_aarch64.dmg
-    sha512: MgfSH6cwFB6yE+eDCe+Sj5x8KNDJCvIgp2lTiIMMOVqyI1AhBN6b2AkpiP5BcTwu3WeTvO5mGux7/23vxxQChQ==
-    size: 10548407
+    sha512: B7mrqhHYBOyi9a7RTQPjGj8pw+x06HIqMMv9xx0GrwL0fw4nARjBQ92WuosUBqnMi6nUItSDQSW33QCwZGPH+g==
+    size: 10123535
+  - url: Mimicry_7.23.152_aarch64.dmg
+    sha512: sfnr2yKfxLoEDrKEoQ3fTMADiRpqfCyLO6qdbXbDDpIdJBwPJVlNy4GDrjbUnKJ2E2h3N3adMa8u7t/vha+16w==
+    size: 10549848
 path: Mimicry.app.tar.gz
-sha512: 0ZO7obvA6FH1WKsuWxFgBvR7d7kZ2JB6hDlthYDu3b+vllf3zSVpcjFGuRNZRHiRitEUJb0krYWS8O/FE2p5yA==
-releaseDate: '2026-12-09T13:17:33Z'
+sha512: B7mrqhHYBOyi9a7RTQPjGj8pw+x06HIqMMv9xx0GrwL0fw4nARjBQ92WuosUBqnMi6nUItSDQSW33QCwZGPH+g==
+releaseDate: '2026-12-09T13:52:13Z'
