@@ -280,10 +280,10 @@ This application uses the following open source software, including both direct 
 | security-framework-sys         | 2.17.0           | MIT OR Apache-2.0                                   | https://github.com/kornelski/rust-security-framework               |
 | selectors                      | 0.41.0           | MPL-2.0                                             | https://github.com/servo/stylo                                     |
 | semver                         | 1.0.28           | MIT OR Apache-2.0                                   | https://github.com/dtolnay/semver                                  |
-| serde                          | 1.0.229          | MIT OR Apache-2.0                                   | https://github.com/serde-rs/serde                                  |
+| serde                          | 1.0.230          | MIT OR Apache-2.0                                   | https://github.com/serde-rs/serde                                  |
 | serde-untagged                 | 0.1.9            | MIT OR Apache-2.0                                   | https://github.com/dtolnay/serde-untagged                          |
-| serde_core                     | 1.0.229          | MIT OR Apache-2.0                                   | https://github.com/serde-rs/serde                                  |
-| serde_derive                   | 1.0.229          | MIT OR Apache-2.0                                   | https://github.com/serde-rs/serde                                  |
+| serde_core                     | 1.0.230          | MIT OR Apache-2.0                                   | https://github.com/serde-rs/serde                                  |
+| serde_derive                   | 1.0.230          | MIT OR Apache-2.0                                   | https://github.com/serde-rs/serde                                  |
 | serde_derive_internals         | 0.29.1           | MIT OR Apache-2.0                                   | https://github.com/serde-rs/serde                                  |
 | serde_json                     | 1.0.157          | MIT OR Apache-2.0                                   | https://github.com/serde-rs/json                                   |
 | serde_path_to_error            | 0.1.20           | MIT OR Apache-2.0                                   | https://github.com/dtolnay/path-to-error                           |
@@ -300,7 +300,7 @@ This application uses the following open source software, including both direct 
 | sharded-slab                   | 0.1.7            | MIT                                                 | https://github.com/hawkw/sharded-slab                              |
 | signal-hook-registry           | 1.4.8            | MIT OR Apache-2.0                                   | https://github.com/vorner/signal-hook                              |
 | simd-adler32                   | 0.3.9            | MIT                                                 | https://github.com/mcountryman/simd-adler32                        |
-| similar                        | 3.2.1            | Apache-2.0                                          | https://github.com/mitsuhiko/similar                               |
+| similar                        | 3.3.0            | Apache-2.0                                          | https://github.com/mitsuhiko/similar                               |
 | siphasher                      | 1.0.3            | MIT/Apache-2.0                                      | https://github.com/jedisct1/rust-siphash                           |
 | slab                           | 0.4.12           | MIT                                                 | https://github.com/tokio-rs/slab                                   |
 | smallvec                       | 1.15.2           | MIT OR Apache-2.0                                   | https://github.com/servo/rust-smallvec                             |
@@ -442,8 +442,8 @@ This application uses the following open source software, including both direct 
 | @react-aria/interactions    | 3.28.1  | Apache-2.0        | https://github.com/adobe/react-spectrum                                            |
 | @react-types/shared         | 3.37.0  | Apache-2.0        | https://github.com/adobe/react-spectrum                                            |
 | @swc/helpers                | 0.5.23  | Apache-2.0        | https://github.com/swc-project/swc.git                                             |
-| @tanstack/react-virtual     | 3.14.31 | MIT               | https://github.com/TanStack/virtual.git                                            |
-| @tanstack/virtual-core      | 3.19.16 | MIT               | https://github.com/TanStack/virtual.git                                            |
+| @tanstack/react-virtual     | 3.14.32 | MIT               | https://github.com/TanStack/virtual.git                                            |
+| @tanstack/virtual-core      | 3.19.17 | MIT               | https://github.com/TanStack/virtual.git                                            |
 | @tauri-apps/api             | 2.13.0  | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri.git                                            |
 | @tauri-apps/plugin-dialog   | 2.9.0   | MIT OR Apache-2.0 | https://github.com/tauri-apps/plugins-workspace                                    |
 | @types/react                | 19.3.3  | MIT               | https://github.com/DefinitelyTyped/DefinitelyTyped.git                             |
@@ -457,8 +457,8 @@ This application uses the following open source software, including both direct 
 | esprima                     | 4.0.1   | BSD-2-Clause      | https://github.com/jquery/esprima.git                                              |
 | fflate                      | 0.8.3   | MIT               | https://github.com/101arrowz/fflate                                                |
 | html-parse-stringify        | 4.0.1   | MIT               | https://github.com/i18next/html-parse-stringify.git                                |
-| i18next                     | 27.2.10 | MIT               | https://github.com/i18next/i18next.git                                             |
-| js-yaml                     | 5.5.0   | MIT               | https://github.com/nodeca/js-yaml                                                  |
+| i18next                     | 27.2.11 | MIT               | https://github.com/i18next/i18next.git                                             |
+| js-yaml                     | 5.5.1   | MIT               | https://github.com/nodeca/js-yaml                                                  |
 | json5                       | 2.2.3   | MIT               | https://github.com/json5/json5.git                                                 |
 | qrcode.react                | 4.2.0   | ISC               | https://github.com/zpao/qrcode.react.git                                           |
 | react                       | 19.3.1  | MIT               | https://github.com/react/react.git                                                 |
@@ -472,7 +472,7 @@ This application uses the following open source software, including both direct 
 | tslib                       | 2.9.1   | 0BSD              | https://github.com/Microsoft/tslib.git                                             |
 | typescript                  | 6.0.3   | Apache-2.0        | https://github.com/microsoft/TypeScript.git                                        |
 | use-sync-external-store     | 1.7.0   | MIT               | https://github.com/react/react.git                                                 |
-| valibot                     | 1.5.0   | MIT               | https://github.com/open-circle/valibot                                             |
+| valibot                     | 1.6.0   | MIT               | https://github.com/open-circle/valibot                                             |
 | w3c-keyname                 | 2.2.8   | MIT               | https://github.com/marijnh/w3c-keyname.git                                         |
 
 ## License Texts / ライセンス全文
@@ -1077,8 +1077,8 @@ limitations under the License.
 
 Used by (2):
 
-- @tanstack/react-virtual 3.14.31
-- @tanstack/virtual-core 3.19.16
+- @tanstack/react-virtual 3.14.32
+- @tanstack/virtual-core 3.19.17
 
 ```
 MIT License
@@ -1443,10 +1443,10 @@ Used by (49):
 - rustc-hash 1.1.0
 - rustix 1.1.6
 - semver 1.0.28
-- serde 1.0.229
+- serde 1.0.230
 - serde-untagged 0.1.9
-- serde_core 1.0.229
-- serde_derive 1.0.229
+- serde_core 1.0.230
+- serde_derive 1.0.230
 - serde_derive_internals 0.29.1
 - serde_json 1.0.157
 - serde_path_to_error 0.1.20
@@ -2342,10 +2342,10 @@ Used by (33):
 - ref-cast-impl 1.0.25
 - ryu 1.0.23
 - semver 1.0.28
-- serde 1.0.229
+- serde 1.0.230
 - serde-untagged 0.1.9
-- serde_core 1.0.229
-- serde_derive 1.0.229
+- serde_core 1.0.230
+- serde_derive 1.0.230
 - serde_derive_internals 0.29.1
 - serde_json 1.0.157
 - serde_path_to_error 0.1.20
@@ -2796,7 +2796,7 @@ Used by (100):
 - serde_with_macros 3.21.0
 - servo_arc 0.5.0
 - signal-hook-registry 1.4.8
-- similar 3.2.1
+- similar 3.3.0
 - smallvec 1.15.2
 - socket2 0.6.4
 - stable_deref_trait 1.2.1
@@ -10265,7 +10265,7 @@ THE SOFTWARE.
 
 Used by (1):
 
-- i18next 27.2.10
+- i18next 27.2.11
 
 ```
 The MIT License (MIT)
@@ -11030,7 +11030,7 @@ Used by (1):
 
 Used by (1):
 
-- js-yaml 5.5.0
+- js-yaml 5.5.1
 
 ```
 (The MIT License)
@@ -19228,7 +19228,7 @@ DEALINGS IN THE SOFTWARE.
 
 Used by (1):
 
-- valibot 1.5.0
+- valibot 1.6.0
 
 ```
 MIT License
