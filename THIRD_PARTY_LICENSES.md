@@ -19,7 +19,7 @@ This application uses the following open source software, including both direct 
 | anstyle-parse                  | 1.0.0            | MIT OR Apache-2.0                                   | https://github.com/rust-cli/anstyle.git                            |
 | anstyle-query                  | 1.1.5            | MIT OR Apache-2.0                                   | https://github.com/rust-cli/anstyle.git                            |
 | anyhow                         | 1.0.103          | MIT OR Apache-2.0                                   | https://github.com/dtolnay/anyhow                                  |
-| apollo-parser                  | 0.8.7            | MIT OR Apache-2.0                                   | https://github.com/apollographql/apollo-rs                         |
+| apollo-parser                  | 0.8.8            | MIT OR Apache-2.0                                   | https://github.com/apollographql/apollo-rs                         |
 | asn1-rs                        | 0.7.2            | MIT OR Apache-2.0                                   | https://github.com/rusticata/asn1-rs.git                           |
 | asn1-rs-derive                 | 0.6.0            | MIT OR Apache-2.0                                   | https://github.com/rusticata/asn1-rs.git                           |
 | asn1-rs-impl                   | 0.2.0            | MIT/Apache-2.0                                      | https://github.com/rusticata/asn1-rs.git                           |
@@ -427,14 +427,14 @@ This application uses the following open source software, including both direct 
 | @codemirror/state           | 6.7.6   | MIT               | https://code.haverbeke.berlin/codemirror/state.git          |
 | @codemirror/streamparser    | 6.0.0   | MIT               | https://code.haverbeke.berlin/codemirror/streamparser.git   |
 | @codemirror/theme-one-dark  | 6.1.3   | MIT               | https://github.com/codemirror/theme-one-dark.git            |
-| @codemirror/view            | 6.44.2  | MIT               | https://code.haverbeke.berlin/codemirror/view.git           |
+| @codemirror/view            | 6.44.3  | MIT               | https://code.haverbeke.berlin/codemirror/view.git           |
 | @lezer/common               | 1.5.5   | MIT               | https://code.haverbeke.berlin/lezer/common.git              |
 | @lezer/highlight            | 1.2.5   | MIT               | https://code.haverbeke.berlin/lezer/highlight.git           |
 | @lezer/javascript           | 1.5.6   | MIT               | https://code.haverbeke.berlin/lezer/javascript.git          |
 | @lezer/lr                   | 1.4.12  | MIT               | https://code.haverbeke.berlin/lezer/lr.git                  |
 | @marijn/find-cluster-break  | 1.0.4   | MIT               | https://code.haverbeke.berlin/marijn/find-cluster-break.git |
-| @tanstack/react-virtual     | 3.14.32 | MIT               | https://github.com/TanStack/virtual.git                     |
-| @tanstack/virtual-core      | 3.19.17 | MIT               | https://github.com/TanStack/virtual.git                     |
+| @tanstack/react-virtual     | 3.15.0  | MIT               | https://github.com/TanStack/virtual.git                     |
+| @tanstack/virtual-core      | 3.21.0  | MIT               | https://github.com/TanStack/virtual.git                     |
 | @tauri-apps/api             | 2.13.0  | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri.git                     |
 | @tauri-apps/plugin-dialog   | 2.9.0   | MIT OR Apache-2.0 | https://github.com/tauri-apps/plugins-workspace             |
 | @types/react                | 19.3.3  | MIT               | https://github.com/DefinitelyTyped/DefinitelyTyped.git      |
@@ -443,8 +443,8 @@ This application uses the following open source software, including both direct 
 | csstype                     | 3.2.3   | MIT               | https://github.com/frenic/csstype                           |
 | fflate                      | 0.8.4   | MIT               | https://github.com/101arrowz/fflate                         |
 | html-parse-stringify        | 4.0.1   | MIT               | https://github.com/i18next/html-parse-stringify.git         |
-| i18next                     | 27.2.11 | MIT               | https://github.com/i18next/i18next.git                      |
-| js-yaml                     | 5.5.1   | MIT               | https://github.com/nodeca/js-yaml                           |
+| i18next                     | 27.2.12 | MIT               | https://github.com/i18next/i18next.git                      |
+| js-yaml                     | 5.6.0   | MIT               | https://github.com/nodeca/js-yaml                           |
 | json5                       | 2.2.3   | MIT               | https://github.com/json5/json5.git                          |
 | qrcode.react                | 4.2.0   | ISC               | https://github.com/zpao/qrcode.react.git                    |
 | react                       | 19.3.1  | MIT               | https://github.com/react/react.git                          |
@@ -475,7 +475,7 @@ Used by (9):
 - @codemirror/state 6.7.6
 - @codemirror/streamparser 6.0.0
 - @codemirror/theme-one-dark 6.1.3
-- @codemirror/view 6.44.2
+- @codemirror/view 6.44.3
 
 ```
 MIT License
@@ -568,8 +568,8 @@ THE SOFTWARE.
 
 Used by (2):
 
-- @tanstack/react-virtual 3.14.32
-- @tanstack/virtual-core 3.19.17
+- @tanstack/react-virtual 3.15.0
+- @tanstack/virtual-core 3.21.0
 
 ```
 MIT License
@@ -1664,7 +1664,7 @@ SOFTWARE.
 
 Used by (1):
 
-- apollo-parser 0.8.7
+- apollo-parser 0.8.8
 
 ```
 ../../LICENSE-MIT
@@ -1674,7 +1674,7 @@ Used by (1):
 
 Used by (1):
 
-- apollo-parser 0.8.7
+- apollo-parser 0.8.8
 
 ```
 ../../LICENSE-APACHE
@@ -7039,7 +7039,7 @@ THE SOFTWARE.
 
 Used by (1):
 
-- i18next 27.2.11
+- i18next 27.2.12
 
 ```
 The MIT License (MIT)
@@ -7532,7 +7532,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 Used by (1):
 
-- js-yaml 5.5.1
+- js-yaml 5.6.0
 
 ```
 (The MIT License)
