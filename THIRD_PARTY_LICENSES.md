@@ -431,8 +431,8 @@ This application uses the following open source software, including both direct 
 | @lezer/javascript           | 1.5.6   | MIT               | https://code.haverbeke.berlin/lezer/javascript.git          |
 | @lezer/lr                   | 1.4.12  | MIT               | https://code.haverbeke.berlin/lezer/lr.git                  |
 | @marijn/find-cluster-break  | 1.0.4   | MIT               | https://code.haverbeke.berlin/marijn/find-cluster-break.git |
-| @tanstack/react-virtual     | 3.15.0  | MIT               | https://github.com/TanStack/virtual.git                     |
-| @tanstack/virtual-core      | 3.21.0  | MIT               | https://github.com/TanStack/virtual.git                     |
+| @tanstack/react-virtual     | 3.15.3  | MIT               | https://github.com/TanStack/virtual.git                     |
+| @tanstack/virtual-core      | 3.22.1  | MIT               | https://github.com/TanStack/virtual.git                     |
 | @tauri-apps/api             | 2.13.0  | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri.git                     |
 | @tauri-apps/plugin-dialog   | 2.9.0   | MIT OR Apache-2.0 | https://github.com/tauri-apps/plugins-workspace             |
 | @types/react                | 19.3.3  | MIT               | https://github.com/DefinitelyTyped/DefinitelyTyped.git      |
@@ -441,7 +441,7 @@ This application uses the following open source software, including both direct 
 | csstype                     | 3.2.3   | MIT               | https://github.com/frenic/csstype                           |
 | fflate                      | 0.8.4   | MIT               | https://github.com/101arrowz/fflate                         |
 | html-parse-stringify        | 4.0.1   | MIT               | https://github.com/i18next/html-parse-stringify.git         |
-| i18next                     | 27.2.12 | MIT               | https://github.com/i18next/i18next.git                      |
+| i18next                     | 27.2.13 | MIT               | https://github.com/i18next/i18next.git                      |
 | js-yaml                     | 5.6.0   | MIT               | https://github.com/nodeca/js-yaml                           |
 | json5                       | 2.2.3   | MIT               | https://github.com/json5/json5.git                          |
 | qrcode.react                | 4.2.0   | ISC               | https://github.com/zpao/qrcode.react.git                    |
@@ -566,8 +566,8 @@ THE SOFTWARE.
 
 Used by (2):
 
-- @tanstack/react-virtual 3.15.0
-- @tanstack/virtual-core 3.21.0
+- @tanstack/react-virtual 3.15.3
+- @tanstack/virtual-core 3.22.1
 
 ```
 MIT License
@@ -7035,7 +7035,7 @@ THE SOFTWARE.
 
 Used by (1):
 
-- i18next 27.2.12
+- i18next 27.2.13
 
 ```
 The MIT License (MIT)
