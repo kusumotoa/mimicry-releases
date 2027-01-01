@@ -3,7 +3,7 @@
 Mimicry は以下のオープンソースソフトウェア (直接の依存と、配布物に含まれる推移的な依存) を利用しています。
 This application uses the following open source software, including both direct and transitive dependencies shipped with it.
 
-(Rust: 62 direct, 403 including transitive; npm runtime: 17 direct, 36 including transitive)
+(Rust: 63 direct, 403 including transitive; npm runtime: 17 direct, 36 including transitive)
 
 ## Rust (Cargo) Dependencies
 
