@@ -1,11 +1,11 @@
-version: 8.0.1
+version: 8.0.2
 files:
   - url: Mimicry.app.tar.gz
-    sha512: W+kUNBfU32LMAC/i9nqp3V0lr+LWigkIwQXIrHJl2uBHkmulZVPmsdxKiq12ec3YQfMDQSeOPENh13OzZmmKtw==
-    size: 9878988
-  - url: Mimicry_8.0.1_aarch64.dmg
-    sha512: 5MIe9/kvctRUXdWvZoece5SsQRSV4pciND6UkQZyzqJQsIadjw1Q6epFj3PJNw9az7t182N969oCjud467W/0Q==
-    size: 10251525
+    sha512: zhLlCKcvpaTaPPt0JRKBDPWDJIgmHLkKFFcvUDXAHKNXcWsbYWGn/mruTj/gykEp3A7K8kmUTQZ5J5q3CB59KQ==
+    size: 9881176
+  - url: Mimicry_8.0.2_aarch64.dmg
+    sha512: VbN8AlOai4aSK5ZY2pWVoK019OC33r2B9QeZq/423Ar6qAJPoC03jcXM3jtIWpqyICwlgkTa0xFKOuCkHkl0+g==
+    size: 10253429
 path: Mimicry.app.tar.gz
-sha512: W+kUNBfU32LMAC/i9nqp3V0lr+LWigkIwQXIrHJl2uBHkmulZVPmsdxKiq12ec3YQfMDQSeOPENh13OzZmmKtw==
-releaseDate: '2027-01-02T09:46:06Z'
+sha512: zhLlCKcvpaTaPPt0JRKBDPWDJIgmHLkKFFcvUDXAHKNXcWsbYWGn/mruTj/gykEp3A7K8kmUTQZ5J5q3CB59KQ==
+releaseDate: '2027-01-02T11:06:28Z'
