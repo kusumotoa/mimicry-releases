@@ -431,18 +431,18 @@ This application uses the following open source software, including both direct 
 | @lezer/javascript           | 1.5.6   | MIT               | https://code.haverbeke.berlin/lezer/javascript.git          |
 | @lezer/lr                   | 1.4.12  | MIT               | https://code.haverbeke.berlin/lezer/lr.git                  |
 | @marijn/find-cluster-break  | 1.0.4   | MIT               | https://code.haverbeke.berlin/marijn/find-cluster-break.git |
-| @tanstack/react-virtual     | 3.15.3  | MIT               | https://github.com/TanStack/virtual.git                     |
-| @tanstack/virtual-core      | 3.22.1  | MIT               | https://github.com/TanStack/virtual.git                     |
+| @tanstack/react-virtual     | 3.15.4  | MIT               | https://github.com/TanStack/virtual.git                     |
+| @tanstack/virtual-core      | 3.22.2  | MIT               | https://github.com/TanStack/virtual.git                     |
 | @tauri-apps/api             | 2.13.0  | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri.git                     |
 | @tauri-apps/plugin-dialog   | 2.9.0   | MIT OR Apache-2.0 | https://github.com/tauri-apps/plugins-workspace             |
-| @types/react                | 19.3.3  | MIT               | https://github.com/DefinitelyTyped/DefinitelyTyped.git      |
+| @types/react                | 19.3.4  | MIT               | https://github.com/DefinitelyTyped/DefinitelyTyped.git      |
 | argparse                    | 3.0.4   | PSF-2.0           | https://github.com/nodeca/argparse                          |
 | crelt                       | 1.0.7   | MIT               | https://code.haverbeke.berlin/marijn/crelt.git              |
 | csstype                     | 3.2.3   | MIT               | https://github.com/frenic/csstype                           |
 | fflate                      | 0.8.4   | MIT               | https://github.com/101arrowz/fflate                         |
 | html-parse-stringify        | 4.0.1   | MIT               | https://github.com/i18next/html-parse-stringify.git         |
-| i18next                     | 27.2.13 | MIT               | https://github.com/i18next/i18next.git                      |
-| js-yaml                     | 5.6.0   | MIT               | https://github.com/nodeca/js-yaml                           |
+| i18next                     | 27.2.15 | MIT               | https://github.com/i18next/i18next.git                      |
+| js-yaml                     | 5.6.1   | MIT               | https://github.com/nodeca/js-yaml                           |
 | json5                       | 2.2.3   | MIT               | https://github.com/json5/json5.git                          |
 | qrcode.react                | 4.2.0   | ISC               | https://github.com/zpao/qrcode.react.git                    |
 | react                       | 19.3.1  | MIT               | https://github.com/react/react.git                          |
@@ -566,8 +566,8 @@ THE SOFTWARE.
 
 Used by (2):
 
-- @tanstack/react-virtual 3.15.3
-- @tanstack/virtual-core 3.22.1
+- @tanstack/react-virtual 3.15.4
+- @tanstack/virtual-core 3.22.2
 
 ```
 MIT License
@@ -918,7 +918,7 @@ Creator: Person: Daniel Thompson-Yvetot
 
 Used by (1):
 
-- @types/react 19.3.3
+- @types/react 19.3.4
 
 ```
     MIT License
@@ -7035,7 +7035,7 @@ THE SOFTWARE.
 
 Used by (1):
 
-- i18next 27.2.13
+- i18next 27.2.15
 
 ```
 The MIT License (MIT)
@@ -7528,7 +7528,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 Used by (1):
 
-- js-yaml 5.6.0
+- js-yaml 5.6.1
 
 ```
 (The MIT License)
